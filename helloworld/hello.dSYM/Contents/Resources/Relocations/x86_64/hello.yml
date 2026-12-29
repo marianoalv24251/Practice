@@ -1,0 +1,5 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     '/Users/Mariano/Practice-1/helloworld/hello'
+relocations:     []
+...
